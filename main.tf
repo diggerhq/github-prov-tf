@@ -16,6 +16,7 @@ resource "github_repository" "demo" {
   allow_squash_merge = true
   allow_rebase_merge = true
 
+
   # Commit message settings (must be valid combinations)
   squash_merge_commit_title   = "COMMIT_OR_PR_TITLE"
   squash_merge_commit_message = "COMMIT_MESSAGES"
